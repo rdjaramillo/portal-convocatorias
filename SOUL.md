@@ -3,7 +3,7 @@
 **Autor:** Ruben Dario Jaramillo
 **Fecha:** 2026-07-04
 **Track:** DEV
-**Repositorio:** Pendiente de entrega (se subirá a GitHub antes del 6 de julio de 2026)
+**Repositorio:** https://github.com/rdjaramillo/portal-convocatorias
 
 ---
 
